@@ -1,0 +1,2 @@
+-- Initial schema for Clara-media (run by Prisma; kept as reference)
+-- Use:  npm run prisma:migrate  from /backend
