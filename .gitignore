@@ -1,5 +1,5 @@
-node_modules
-dist
+node_modules/
+dist/
 .env
 .env.local
 uploads/
@@ -7,3 +7,5 @@ uploads/
 .DS_Store
 .vscode/
 .idea/
+backend/node_modules/
+frontend/node_modules/
